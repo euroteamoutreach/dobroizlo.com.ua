@@ -19,6 +19,13 @@
 [context.branch-deploy.environment]
   HUGO_VERSION = "0.167.0"
 
+# No English homepage: send the English root to the only English page.
+# Must stay above the /en/* rule, because the first match wins.
+[[redirects]]
+  from = "/en/"
+  to = "/en/distributors/"
+  status = 302
+
 # Serve English 404 for missing /en/* paths
 [[redirects]]
   from = "/en/*"

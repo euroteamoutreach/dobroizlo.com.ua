@@ -261,7 +261,8 @@ enableRobotsTXT = true
   full site; `en` (weight 2) is scoped to the distributor page at
   `/en/distributors/`. Each language sets `locale` and `label` (used by the
   language switcher); `title` and the navigation menu are nested per-language
-  under `[languages.uk]`
+  under `[languages.uk]`. There is no English homepage, so `netlify.toml`
+  redirects `/en/` to `/en/distributors/` (302)
 - **`enableRobotsTXT = true`** — Hugo generates `robots.txt`
 - **`[taxonomies]`** — empty block explicitly disables Hugo's default
   taxonomy generation (no tags, categories, etc.)
