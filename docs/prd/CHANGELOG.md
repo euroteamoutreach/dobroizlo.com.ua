@@ -34,6 +34,14 @@ Each entry records one deviation or decision:
 
 ## Entries
 
+### 2026-12-15 — `03-site-structure.md` §"Notes on Configuration" (English root)
+
+**What changed:** `/en/` now redirects (302) to `/en/distributors/` instead of returning a 404. Other missing `/en/*` paths still get the English 404 page.
+
+**Why:** The distributor page is the only English page, so the English root was a dead end for anyone who typed or trimmed a URL to it. The redirect is temporary rather than permanent so cached redirects don't get in the way if an English homepage is added later.
+
+**Category:** Discovery
+
 ### 2026-11-19 — `01-architecture.md` §"JavaScript: Alpine.js (Minimal)", `01-architecture.md` §"Summary of Technology Decisions", `04-templates.md` §"Base Layout (`baseof.html`)", `06-risks-and-future.md` §"Low Risk"
 
 **What changed:** Alpine.js is no longer loaded from the jsDelivr CDN. It is an npm devDependency bundled through `js.Build` (`assets/js/main.js` via a shared `layouts/partials/js-bundle.html` partial, which the per-page scripts now use too), fingerprinted with SRI in production, and rendered after the `page-js` block. The "Alpine.js CDN" low-risk item is removed since the dependency no longer exists.
