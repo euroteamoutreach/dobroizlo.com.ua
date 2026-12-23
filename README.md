@@ -9,7 +9,7 @@ comic book, rebuilt with Hugo.
 
 ## Tech Stack
 
-- [Hugo](https://gohugo.io/) 0.172.3 — static site generator
+- [Hugo](https://gohugo.io/) 0.173.0 — static site generator
 - [Tailwind CSS v4](https://tailwindcss.com/) — utility-first CSS
 - [Alpine.js](https://alpinejs.dev/) — lightweight JS for interactivity
 - [Netlify](https://www.netlify.com/) — hosting and contact-form handling
@@ -20,7 +20,7 @@ comic book, rebuilt with Hugo.
 
 ## Prerequisites
 
-- [Hugo](https://gohugo.io/) 0.172.3
+- [Hugo](https://gohugo.io/) 0.173.0
 - [Node.js](https://nodejs.org/) 22
 
 ## Build Commands
