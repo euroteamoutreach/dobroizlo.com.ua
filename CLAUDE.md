@@ -87,14 +87,7 @@ Additional conventions:
 
 ### Project Board
 
-Joshua follows the work on the ["dobroizlo.com.ua Development"](https://github.com/orgs/euroteamoutreach/projects/15) board, so Claude keeps the cards current without being asked.
-
-- **Up Next** holds issues chosen for upcoming work, in order. What merely waits for its turn stays in **Backlog**.
-- **Parked** holds an issue or PR that is left alone on purpose until a date or an event, such as a major upgrade that was put off.
-- Move an issue to **In Progress** when work on it starts.
-- When a PR opens, move its card to **In Review**, and the card of its issue too. This also holds for a PR without an issue.
-- After the merge, the board moves both cards to **Done**. Confirm that it did, and that the Netlify production deploy succeeded. If the deploy failed, move the issue back to **In Progress**.
-- Move a card through its issue's or PR's own project item. Do not use `gh project item-list`, which reads the whole board on every call and can exhaust GitHub's hourly GraphQL limit.
+The board is ["dobroizlo.com.ua Development"](https://github.com/orgs/euroteamoutreach/projects/15). The rules for moving cards are in the global `CLAUDE.md` under "Project Board". The production deploy here is Netlify's, which posts no status on `main`, so confirm it from the live page.
 
 ## Label Taxonomy
 
